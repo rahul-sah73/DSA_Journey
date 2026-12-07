@@ -67,3 +67,15 @@ vcpkg_installed/
 Testing/
 .cache/
 .vscode/
+
+# Ignore compiled binaries (files without extensions)
+*
+!*/
+!*.cpp
+!*.c
+!*.h
+!*.py
+!*.java
+!*.md
+!*.xlsx
+!.gitignore
